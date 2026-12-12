@@ -13,5 +13,3 @@ jobs:
     with:
       project_file: ./src/AAXClean.Codecs/AAXClean.Codecs.csproj
       nuspec_file: ./AAXClean.Codecs.nuspec
-    secrets:
-      nuget_token: ${{ secrets.NUGET_API_KEY }}

@@ -18,20 +18,18 @@ on:
         type: string
         description: 'Path to the .nuspec file'
         required: true
-    secrets:
-      nuget_token:
-        description: 'Nuget Api authentication token'
-        required: false      
-
 env:
   DOTNET_CONFIGURATION: 'Release'
-  DOTNET_VERSION: '10.x'
+  DOTNET_VERSION: '11.x'
   NUGET_SOURCE: 'https://api.nuget.org/v3/index.json'
 
 jobs:
   build:
     name: Build and Publish
     runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
     steps:
       - uses: actions/checkout@v6
       - name: Setup .NET
@@ -71,8 +69,14 @@ jobs:
           if-no-files-found: error
           retention-days: 7
           
+      - name: NuGet login
+        uses: NuGet/login@v1
+        id: login
+        with:
+          user: mbucari1
+          
       - name: Publish nupkg
         continue-on-error : true
         run: |
-          dotnet nuget push '${{ steps.build_pack.outputs.nupkg }}' -s ${{ env.NUGET_SOURCE }} -k ${{ secrets.nuget_token }} --skip-duplicate
+          dotnet nuget push '${{ steps.build_pack.outputs.nupkg }}' -s ${{ env.NUGET_SOURCE }} -k ${{ steps.login.outputs.NUGET_API_KEY }} --skip-duplicate
               
