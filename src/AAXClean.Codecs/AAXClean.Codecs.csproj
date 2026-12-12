@@ -1,8 +1,8 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFrameworks>net10.0;net8.0</TargetFrameworks>
-		<Version>3.1.1</Version>
+		<TargetFrameworks>net11.0;net10.0</TargetFrameworks>
+		<Version>3.3.0</Version>
 		<Authors>MrGneissGuy</Authors>
 		<Company>Just Me, Inc.</Company>
 		<RuntimeIdentifiers>win-x64;win-arm64;linux-arm64;linux-x64;osx-arm64;osx-x64</RuntimeIdentifiers>

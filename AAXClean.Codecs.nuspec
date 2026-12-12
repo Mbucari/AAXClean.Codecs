@@ -15,21 +15,21 @@
 		<requireLicenseAcceptance>false</requireLicenseAcceptance>
 		<dependencies>
 			<group targetFramework="net10.0">
-				<dependency id="AAXClean" version="3.1.1" />
+				<dependency id="AAXClean" version="3.3.0" />
 				<dependency id="NAudio.Core" version="2.2.1" />
 			</group>
-			<group targetFramework="net8.0">
-				<dependency id="AAXClean" version="3.1.1" />
+			<group targetFramework="net11.0">
+				<dependency id="AAXClean" version="3.3.0" />
 				<dependency id="NAudio.Core" version="2.2.1" />
 			</group>
 		</dependencies>
 	</metadata>
 	<dependencies>
 		<group targetFramework="net10.0">
-			<dependency id="NAudio.Lame" version="1.2.1" />
+			<dependency id="NAudio.Lame" version="1.3.0" />
 		</group>
-		<group targetFramework="net8.0">
-			<dependency id="NAudio.Lame" version="1.2.1" />
+		<group targetFramework="net11.0">
+			<dependency id="NAudio.Lame" version="1.3.0" />
 		</group>
 	</dependencies>
 	<files>
@@ -44,13 +44,13 @@
 		
 		<file src="src\AAXClean.Codecs\bin\Release\net10.0\NAudio.Lame.dll" target="runtimes/any/lib/net10.0/NAudio.Lame.dll" />
 		<file src="src\AAXClean.Codecs\bin\Release\net10.0\AAXClean.Codecs.dll" target="runtimes/any/lib/net10.0/AAXClean.Codecs.dll" />
-		<file src="src\AAXClean.Codecs\bin\Release\net8.0\NAudio.Lame.dll" target="runtimes/any/lib/net8.0/NAudio.Lame.dll" />
-		<file src="src\AAXClean.Codecs\bin\Release\net8.0\AAXClean.Codecs.dll" target="runtimes/any/lib/net8.0/AAXClean.Codecs.dll" />
+		<file src="src\AAXClean.Codecs\bin\Release\net11.0\NAudio.Lame.dll" target="runtimes/any/lib/net11.0/NAudio.Lame.dll" />
+		<file src="src\AAXClean.Codecs\bin\Release\net11.0\AAXClean.Codecs.dll" target="runtimes/any/lib/net11.0/AAXClean.Codecs.dll" />
 		
 		<file src="src\AAXClean.Codecs\bin\Release\net10.0\NAudio.Lame.dll" target="lib\net10.0\NAudio.Lame.dll" />
 		<file src="src\AAXClean.Codecs\bin\Release\net10.0\AAXClean.Codecs.dll" target="lib\net10.0\AAXClean.Codecs.dll" />
-		<file src="src\AAXClean.Codecs\bin\Release\net8.0\NAudio.Lame.dll" target="lib\net8.0\NAudio.Lame.dll" />
-		<file src="src\AAXClean.Codecs\bin\Release\net8.0\AAXClean.Codecs.dll" target="lib\net8.0\AAXClean.Codecs.dll" />
+		<file src="src\AAXClean.Codecs\bin\Release\net11.0\NAudio.Lame.dll" target="lib\net11.0\NAudio.Lame.dll" />
+		<file src="src\AAXClean.Codecs\bin\Release\net11.0\AAXClean.Codecs.dll" target="lib\net11.0\AAXClean.Codecs.dll" />
 		
 		<file src="README.md" target="docs\" />
 		<file src="LICENSE.txt" target="LICENSE.txt" />
