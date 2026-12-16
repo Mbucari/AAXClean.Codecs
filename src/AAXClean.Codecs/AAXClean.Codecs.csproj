@@ -26,6 +26,10 @@
 		<IncludeSymbols>False</IncludeSymbols>
 		<DebugType>embedded</DebugType>
 	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\NAudio.Lame\NAudio.Lame.csproj" />
+	</ItemGroup>
 	
 	<ItemGroup>
 		<Content Include="runtimes\**\*">
