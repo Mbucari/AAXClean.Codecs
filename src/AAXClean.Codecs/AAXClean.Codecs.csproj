@@ -5,6 +5,12 @@
 		<Summary>An add-on module for AAXClean to filter aac audio. </Summary>
 		<Tags>Audible AAC AAXC m4b mp3 audiobook</Tags>
 		<PackageTags>Audible AAC AAXC m4b mp3 audiobook</PackageTags>
+		<NuspecFile>../../AAXClean.Codecs.nuspec</NuspecFile>
+		<NuspecProperties>
+			version=$(Version);
+			AAXCleanVersionMin=$(AAXCleanVersionMin);
+			AAXCleanVersionMax=$(AAXCleanVersionMax);
+		</NuspecProperties>
 	</PropertyGroup>
 
 	<ItemGroup>

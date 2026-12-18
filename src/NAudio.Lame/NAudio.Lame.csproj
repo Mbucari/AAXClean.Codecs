@@ -7,7 +7,7 @@
     <PackageReference Include="NAudio.Core" Version="2.2.1" />
   </ItemGroup>
   <ItemGroup Condition="'$(Configuration)'=='Release'">
-    <PackageReference Include="AAXClean" Version="[3.3.2-alpha1,4.0.0)" />
+	  <PackageReference Include="AAXClean" Version="[$(AAXCleanVersionMin),$(AAXCleanVersionMax))" />
   </ItemGroup>
   <ItemGroup Condition="'$(Configuration)'=='Debug'">
 	  <ProjectReference Include="..\..\..\AAXClean\src\AAXClean\AAXClean.csproj" />

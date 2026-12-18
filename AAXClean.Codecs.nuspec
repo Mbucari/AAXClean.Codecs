@@ -15,11 +15,11 @@
 		<requireLicenseAcceptance>false</requireLicenseAcceptance>
 		<dependencies>
 			<group targetFramework="net10.0">
-				<dependency id="AAXClean" version="[3.3.2,4.0.0)" />
+				<dependency id="AAXClean" version="[$AAXCleanVersionMin$,$AAXCleanVersionMax$)" />
 				<dependency id="NAudio.Core" version="2.2.1" />
 			</group>
 			<group targetFramework="net11.0">
-				<dependency id="AAXClean" version="[3.3.2,4.0.0)" />
+				<dependency id="AAXClean" version="[$AAXCleanVersionMin$,$AAXCleanVersionMax$)" />
 				<dependency id="NAudio.Core" version="2.2.1" />
 			</group>
 		</dependencies>
